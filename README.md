@@ -8,7 +8,7 @@
 
 **Anthony Santillan**
 
-*ITSA Student*
+*IT Student*
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthony-santillan-79784a459)
 
