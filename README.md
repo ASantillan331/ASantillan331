@@ -1,12 +1,12 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22ASantillan331%22%2C%22name%22%3A%22%22%2C%22email%22%3A%22santillan331%40gmail.com%22%2C%22linkedin%22%3A%22www.linkedin.com%2Fin%2Fanthony-santillan-79784a459%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22Aspiring%20IT%20professional%20completing%20hands-on%20training%20at%20MyComputerCareer.%20Building%20a%20foundation%20in%20AI%20workloads%2C%20systems%2C%20and%20IT%20support.%20Open%20to%20entry-level%20roles%20and%20ready%20to%20contribute%20from%20day%20one.%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22ASantillan331%22%2C%22name%22%3A%22Anthony%20Santillan%22%2C%22email%22%3A%22santillan331%40gmail.com%22%2C%22linkedin%22%3A%22www.linkedin.com%2Fin%2Fanthony-santillan-79784a459%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22Aspiring%20IT%20professional%20completing%20hands-on%20training%20at%20MyComputerCareer.%20Building%20a%20foundation%20in%20AI%20workloads%2C%20systems%2C%20and%20IT%20support.%20Open%20to%20entry-level%20roles%20and%20ready%20to%20contribute%20from%20day%20one.%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
 <img src="https://github.com/ASantillan331.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-# Hi there, I'm Your Name
+# Hi there, I'm Anthony Santillan
 
-**Your Name**
+**Anthony Santillan**
 
 *ITSA Student*
 
